@@ -1,0 +1,13 @@
+// Cloudflare settings for this demo site. Static files only, no server code.
+// The Worker name must match the project name you pick in the Cloudflare dashboard.
+{
+  "name": "ember-oak-demo",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": true,
+  "preview_urls": false
+}
